@@ -1,0 +1,18 @@
+# Pin the heaviest dependencies to a stable, recent version
+google-cloud-aiplatform>=1.70.0
+google-generativeai>=0.8.0
+tzlocal>=5.3
+
+# Essential utilities
+python-dotenv
+regex
+requests
+google-adk
+groq
+aiohttp
+fastapi
+authlib
+opentelemetry-api
+opentelemetry-sdk
+mcp
+httpx

@@ -1,0 +1,30 @@
+﻿Γ£à Root_Planner initialized with Callable Wrappers.
+User Query: What critical ingredient is mentioned in the 2017 Agoo festival?
+
+==================================================
+≡ƒÜÇ INITIALIZING DISTRIBUTED RLM TRAJECTORY
+--- Primary PC: Root Planner (Gemini 1.5 Pro) ---
+--- Secondary PC: Expert Worker (Ollama/Phi-3) ---
+==================================================
+
+python : Groq API Error: 
+'LlmRequest' object has no 
+attribute 'tools'
+At line:1 char:32
++ $env:PYTHONIOENCODING='utf-8'; 
+python main.py 2>&1 | Out-File 
+-Encodi ...
++                                
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : Not 
+   Specified: (Groq API Error:..  
+  .tribute 'tools':String) [],    
+ RemoteException
+    + FullyQualifiedErrorId : Nat 
+   iveCommandError
+ 
+
+==================================================
+FINAL VERIFIED ANSWER:
+Analysis complete, but no text response generated.
+==================================================

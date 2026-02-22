@@ -1,0 +1,33 @@
+﻿Γ£à Root_Planner initialized with Callable Wrappers.
+User Query: What critical ingredient is mentioned in the 2017 Agoo festival?
+
+==================================================
+≡ƒÜÇ INITIALIZING DISTRIBUTED RLM TRAJECTORY
+--- Primary PC: Root Planner (Gemini 1.5 Pro) ---
+--- Secondary PC: Expert Worker (Ollama/Phi-3) ---
+==================================================
+
+python : Groq API Error: Error code: 400 - {'error': {'message': 
+'invalid JSON schema for tool read_context_snippet, 
+tools[0].function.parameters: jsonschema 
+file:///home/di/params.json compilation failed: 
+\'/properties/end_char/type\' does not validate with https://json-s
+chema.org/draft/2020-12/schema#/allOf/1/$ref/properties/properties/
+additionalProperties/$dynamicRef/allOf/3/$ref/properties/type/anyOf
+/0/$ref/enum: value must be one of "array", "boolean", "integer", 
+"null", "number", "object", "string"', 'type': 
+'invalid_request_error', 'param': 'tool read_context_snippet, 
+tools[0].function.parameters'}}
+At line:1 char:32
++ $env:PYTHONIOENCODING='utf-8'; python main.py 2>&1 | Out-File 
+-Encodi ...
++                                ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Groq API Error:...n.p 
+   arameters'}}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+==================================================
+FINAL VERIFIED ANSWER:
+Analysis complete, but no text response generated.
+==================================================

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\Harsha\Downloads\rlm_project_demonistration\rlm-visualizer\debug_agent_error.py", line 16, in main
+    async for chunk in planner_agent.run_async(query):
+        print(chunk)
+  File "C:\Users\Harsha\Downloads\rlm_project_demonistration\rlm-visualizer\venv\Lib\site-packages\google\adk\agents\base_agent.py", line 286, in run_async
+    ctx = self._create_invocation_context(parent_context)
+  File "C:\Users\Harsha\Downloads\rlm_project_demonistration\rlm-visualizer\venv\Lib\site-packages\google\adk\agents\base_agent.py", line 404, in _create_invocation_context
+    invocation_context = parent_context.model_copy(update={'agent': self})
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'model_copy'
